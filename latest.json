@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T10:25:13Z",
+  "updated": "2026-12-29T10:25:56Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -19,6 +19,15 @@
       "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.2.0/DAWReel-1.2.0.dmg",
       "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.2.0/DAWReel-1.2.0.pkg",
       "notes": "Speed/quality gating fix (HIGH locked to Pro, default MEDIUM, correct H.264 labels), 10 ms de-click fade on recording stop, and CHECK FOR UPDATES in the licence panel (version checker)."
+    },
+    "chordsmith": {
+      "name": "ChordSmith",
+      "version": "0.41.0",
+      "released": "2026-12-29T10:25:56Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/chordsmith-v0.41.0",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-v0.41.0/ChordSmith-0.41.0.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-v0.41.0/ChordSmith-0.41.0.pkg",
+      "notes": "Adds version checker: click the version in the header for CHECK FOR UPDATES / GET UPDATE (reads the public release manifest)."
     }
   }
 }
