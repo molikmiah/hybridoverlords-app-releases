@@ -85,11 +85,18 @@ export GUMROAD_PRODUCT_ID=...       # GET https://api.gumroad.com/v2/products?ac
 RELEASE_NOTES="what's new" ./scripts/publish-release.sh
 ```
 
+You can also point it at an env file (`GUMROAD_ENV_FILE=/path/gumroad.env`, keys `access_token` and
+an optional `GUMROAD_PRODUCT_ID`), and `GUMROAD_PRODUCT_ID` accepts a comma-separated list when one app
+has several listings (e.g. DAWReel Pro + Free ship the same binary).
+
 The script then runs Gumroad's file-upload API for you: `POST /v2/files/presign` → `PUT` each
 part to its presigned URL (capturing ETags) → `POST /v2/files/complete` → `PUT /v2/products/:id`
 with `files[][url]` for the new uploads. `files[]` on the product update is a **full replacement**
 (old files are deleted — the "delete old file, upload new one" flow), so buyers on Gumroad get the
-new build straight away. `GUMROAD_FILES=pkg` limits the upload to the `.pkg` (default `pkg,dmg`).
+new build straight away. Because a file embedded in the product description (`rich_content`
+`fileEmbed` nodes) cannot simply be deleted, the script does the swap in two PUTs: add the new
+files next to the old ones and capture their ids from `file_id_mappings`, then repoint the
+`fileEmbed` nodes to the new ids and drop the old files — the description text stays untouched. `GUMROAD_FILES=pkg` limits the upload to the `.pkg` (default `pkg,dmg`).
 Keep the token in the environment only — never commit it.
 
 ## Publishing
