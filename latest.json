@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T16:17:48Z",
+  "updated": "2026-12-29T23:58:50Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.6.1",
-      "released": "2026-12-29T16:17:48Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.6.1",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.6.1/DAWReel-1.6.1.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.6.1/DAWReel-1.6.1.pkg",
+      "version": "1.7.0",
+      "released": "2026-12-29T23:58:50Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.7.0",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.7.0/DAWReel-1.7.0.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.7.0/DAWReel-1.7.0.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "DAWReel 1.6.1. FIX: plugin windows inside the DAW (e.g. Studio One / Studio Pro plugin editors, which are floating windows at windowLayer 3) now appear in the SOURCE dropdown and can be recorded as the source \u2014 previously the window list only kept layer-0 windows, so plugin windows were hidden. ScreenCaptureKit lists and captures them at full frame rate; verified against a Studio Pro 8 plugin window (840x714 @2x). Note: a single-window capture only sees that one window \u2014 if you record the main DAW window, floating plugin windows on top of it are separate windows and are not included in that capture."
+      "notes": "Live VFX (Pro): Beat Glitch, VHS Tape, RGB Split, Liquid Wave \u2014 latched rack with hardware knobs, live preview + recorded MP4, adaptive perf ladder"
     },
     "chordsmith": {
       "name": "ChordSmith",
