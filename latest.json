@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T14:33:50Z",
+  "updated": "2026-12-29T14:50:41Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.5.0",
-      "released": "2026-12-29T14:33:50Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.5.0",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.5.0/DAWReel-1.5.0.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.5.0/DAWReel-1.5.0.pkg",
+      "version": "1.6.0",
+      "released": "2026-12-29T14:50:41Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.6.0",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.6.0/DAWReel-1.6.0.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.6.0/DAWReel-1.6.0.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "DAWReel 1.5.0 \u2014 the big release. NEW: Webcam capture with SPLIT STACK layout (webcam top 44% / DAW bottom 56%) and a round webcam PiP in four corners over Blurred Fill & Center Crop; real camera picker (FaceTime HD, OBS Virtual Camera, Continuity Camera); the webcam only runs while Split/PiP needs it. NEW: bundled 'DAWReel Camera' helper makes the webcam work inside hosts that can't be granted camera permission (Studio Pro 8) \u2014 macOS lists DAWReel Camera in Privacy & Security > Camera; in-app camera permission banner with Allow / Open Settings and auto-reconnect. NEW: switch layout or scroll the pan WHILE recording \u2014 eased cross-fades (450 ms) and eased panning (180 ms) baked into the recording too. FIXES: external-display capture sizing (Retina / 1080p / scaled 4K) with auto re-arm on display change; blank preview pane on load; session state now saved (layout, pan, frame rate, webcam, PiP)."
+      "notes": "DAWReel 1.6.0. NEW: Webcam free trial \u2014 try PiP / Split Stack for 3 recordings in the Free version, then upgrade to Pro to keep using the webcam (Pro is unlimited). The webcam panel shows a trial badge (e.g. 'WEBCAM TRIAL \u00b7 2 FREE RECORDINGS LEFT'); after the 3rd webcam recording the webcam turns off and the next use prompts for Pro. Everything else from 1.5.0: Split Stack layout (webcam top / DAW bottom), round webcam PiP in 4 corners, real camera picker, live eased layout + pan while recording, external-display capture fix, DAWReel Camera helper for hosts like Studio Pro."
     },
     "chordsmith": {
       "name": "ChordSmith",
