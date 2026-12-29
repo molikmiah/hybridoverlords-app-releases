@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T11:39:52Z",
+  "updated": "2026-12-29T12:08:46Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.2.0",
-      "released": "2026-12-29T11:22:24Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.2.0",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.2.0/DAWReel-1.2.0.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.2.0/DAWReel-1.2.0.pkg",
+      "version": "1.3.0",
+      "released": "2026-12-29T12:08:46Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.3.0",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.3.0/DAWReel-1.3.0.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.3.0/DAWReel-1.3.0.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "Speed/quality gating fix (HIGH locked to Pro, default MEDIUM, correct H.264 labels), 10 ms de-click fade on recording stop, and CHECK FOR UPDATES in the licence panel (version checker)."
+      "notes": "Updates the in-app upgrade link to the new Pro permalink (/l/dawreel); CHECK FOR UPDATES in the licence panel; 10 ms de-click fade on stop; quality gating fix (HIGH locked to Pro, default MEDIUM, H.264 labels)."
     },
     "chordsmith": {
       "name": "ChordSmith",
