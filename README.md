@@ -49,6 +49,32 @@ https://raw.githubusercontent.com/molikmiah/hybridoverlords-app-releases/main/la
 When `version` is newer than the running app, the app shows **UPDATE AVAILABLE** (and a badge on
 the licence/version button) with a **GET vX** button that opens the release page in the browser.
 
+## Stable "always latest" downloads
+
+Every publish also updates a rolling per-app release `<app>-latest` whose assets keep the **same
+filename forever** (replaced on each release), so a storefront or website can link to one URL and
+never be edited again:
+
+| App | Stable download (always current) |
+|---|---|
+| Samurai Chop | `https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/samuraichop-latest/SamuraiChop.pkg` (or `.dmg`) |
+| DAWReel | `https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg` (or `.dmg`) |
+| ChordSmith | `https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-latest/ChordSmith.pkg` (or `.dmg`) |
+
+The rolling releases are tagged `samuraichop-latest`, `dawreel-latest`, `chordsmith-latest`; the
+pinned, never-changing builds live under `<app>-v<version>`. `latest.json` carries both the pinned
+URLs (`pkg` / `dmg`) and the stable ones (`latest_pkg` / `latest_dmg`).
+
+### Gumroad
+
+- **Link once, never touch Gumroad again:** put the stable `.pkg` URL above in the product's
+  *Content → Link* (one link per product). Every release is then live for buyers the moment
+  `publish-release.sh` runs.
+- **Or keep the file on Gumroad (buyers-only download):** replace the product file on each release
+  (existing buyers automatically get the new file), or automate it with Gumroad's file-upload API
+  (OAuth token with the `edit_products` scope: `POST /v2/files/presign` → `PUT` parts → `POST
+  /v2/files/complete` → attach the returned `file_url` via `PUT /v2/products/:id`).
+
 ## Publishing
 
 Each private repo has `scripts/publish-release.sh`:
@@ -58,8 +84,8 @@ Each private repo has `scripts/publish-release.sh`:
 RELEASE_NOTES="what's new in one line" ./scripts/publish-release.sh
 ```
 
-It uploads `dist/*.pkg` + `dist/*.dmg` to a new release here (`<app>-v<version>`), then updates
-`latest.json` for that app. GitHub Releases has no bandwidth cap on public repos; files must be
+It uploads `dist/*.pkg` + `dist/*.dmg` to the versioned release (`<app>-v<version>`) and to the
+rolling `<app>-latest` release (fixed asset names), then updates `latest.json` for that app. GitHub Releases has no bandwidth cap on public repos; files must be
 under 2 GiB each.
 
 ## Support
