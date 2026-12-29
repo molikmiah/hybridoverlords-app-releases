@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T14:07:02Z",
+  "updated": "2026-12-29T14:33:50Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.4.3",
-      "released": "2026-12-29T14:07:02Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.3",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.3/DAWReel-1.4.3.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.3/DAWReel-1.4.3.pkg",
+      "version": "1.5.0",
+      "released": "2026-12-29T14:33:50Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.5.0",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.5.0/DAWReel-1.5.0.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.5.0/DAWReel-1.5.0.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "Fixes the DAWReel Camera helper disconnecting right after it starts (macOS unix socket inherited non-blocking mode, so the plugin mis-read a large webcam frame as EOF and killed the helper \u2014 camera LED blinked and reconnected in a loop). Webcam now streams properly through DAWReel Camera in hosts like Studio Pro 8."
+      "notes": "DAWReel 1.5.0 \u2014 the big release. NEW: Webcam capture with SPLIT STACK layout (webcam top 44% / DAW bottom 56%) and a round webcam PiP in four corners over Blurred Fill & Center Crop; real camera picker (FaceTime HD, OBS Virtual Camera, Continuity Camera); the webcam only runs while Split/PiP needs it. NEW: bundled 'DAWReel Camera' helper makes the webcam work inside hosts that can't be granted camera permission (Studio Pro 8) \u2014 macOS lists DAWReel Camera in Privacy & Security > Camera; in-app camera permission banner with Allow / Open Settings and auto-reconnect. NEW: switch layout or scroll the pan WHILE recording \u2014 eased cross-fades (450 ms) and eased panning (180 ms) baked into the recording too. FIXES: external-display capture sizing (Retina / 1080p / scaled 4K) with auto re-arm on display change; blank preview pane on load; session state now saved (layout, pan, frame rate, webcam, PiP)."
     },
     "chordsmith": {
       "name": "ChordSmith",
