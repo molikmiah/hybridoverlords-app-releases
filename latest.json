@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T13:32:42Z",
+  "updated": "2026-12-29T13:41:57Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.4.0",
-      "released": "2026-12-29T13:32:42Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.0",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.0/DAWReel-1.4.0.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.0/DAWReel-1.4.0.pkg",
+      "version": "1.4.1",
+      "released": "2026-12-29T13:41:57Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.1",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.1/DAWReel-1.4.1.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.1/DAWReel-1.4.1.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "New: webcam capture! SPLIT STACK layout is live (webcam on top 44%, DAW on the bottom 56%) and a round webcam PiP overlay (4 corners: TL/TR/BL/BR) works over Blurred Fill and Center Crop. The webcam picker lists your real cameras (FaceTime HD, OBS Virtual Camera, Continuity Camera), only runs while Split Stack or PiP needs it, and shows a Retry button with a clear message if macOS denies camera access. Layout switches and panning are still eased in both preview and recording."
+      "notes": "Fixes: (1) blank preview pane on plugin load (the live preview image was hidden with the mock layer); (2) in-app camera permission prompt \u2014 a banner with ALLOW CAMERA (macOS prompt) and OPEN SETTINGS (deep-links to System Settings > Privacy & Security > Camera), auto-connects when access is granted, and explains when the host app doesn't declare camera access. Picking a webcam also turns the PiP on automatically."
     },
     "chordsmith": {
       "name": "ChordSmith",
