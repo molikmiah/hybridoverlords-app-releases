@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T11:20:50Z",
+  "updated": "2026-12-29T11:22:24Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -16,7 +16,7 @@
     "dawreel": {
       "name": "DAWReel",
       "version": "1.2.0",
-      "released": "2026-12-29T11:20:50Z",
+      "released": "2026-12-29T11:22:24Z",
       "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.2.0",
       "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.2.0/DAWReel-1.2.0.dmg",
       "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.2.0/DAWReel-1.2.0.pkg",
