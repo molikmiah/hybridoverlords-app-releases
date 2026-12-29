@@ -75,6 +75,23 @@ URLs (`pkg` / `dmg`) and the stable ones (`latest_pkg` / `latest_dmg`).
   (OAuth token with the `edit_products` scope: `POST /v2/files/presign` → `PUT` parts → `POST
   /v2/files/complete` → attach the returned `file_url` via `PUT /v2/products/:id`).
 
+### Automated Gumroad upload (optional)
+
+`scripts/publish-release.sh` can also replace the paid Gumroad product's files on every release:
+
+```sh
+export GUMROAD_ACCESS_TOKEN=...     # Settings → Advanced → Application → Full access → Generate access token
+export GUMROAD_PRODUCT_ID=...       # GET https://api.gumroad.com/v2/products?access_token=... (product "id")
+RELEASE_NOTES="what's new" ./scripts/publish-release.sh
+```
+
+The script then runs Gumroad's file-upload API for you: `POST /v2/files/presign` → `PUT` each
+part to its presigned URL (capturing ETags) → `POST /v2/files/complete` → `PUT /v2/products/:id`
+with `files[][url]` for the new uploads. `files[]` on the product update is a **full replacement**
+(old files are deleted — the "delete old file, upload new one" flow), so buyers on Gumroad get the
+new build straight away. `GUMROAD_FILES=pkg` limits the upload to the `.pkg` (default `pkg,dmg`).
+Keep the token in the environment only — never commit it.
+
 ## Publishing
 
 Each private repo has `scripts/publish-release.sh`:
