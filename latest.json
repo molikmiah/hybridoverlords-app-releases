@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T13:21:40Z",
+  "updated": "2026-12-29T13:32:42Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.3.3",
-      "released": "2026-12-29T13:21:40Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.3.3",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.3.3/DAWReel-1.3.3.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.3.3/DAWReel-1.3.3.pkg",
+      "version": "1.4.0",
+      "released": "2026-12-29T13:32:42Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.0",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.0/DAWReel-1.4.0.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.0/DAWReel-1.4.0.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "Live layout + pan while recording: switch BLURRED FILL <-> CENTER CROP and scroll the PAN CROP slider during a take \u2014 the recording and preview follow along. Layout switches cross-fade smoothly (450 ms eased) and panning is eased (180 ms) so motion never jumps. Also fixed a transparent dark band at the top/bottom of blurred-fill frames."
+      "notes": "New: webcam capture! SPLIT STACK layout is live (webcam on top 44%, DAW on the bottom 56%) and a round webcam PiP overlay (4 corners: TL/TR/BL/BR) works over Blurred Fill and Center Crop. The webcam picker lists your real cameras (FaceTime HD, OBS Virtual Camera, Continuity Camera), only runs while Split Stack or PiP needs it, and shows a Retry button with a clear message if macOS denies camera access. Layout switches and panning are still eased in both preview and recording."
     },
     "chordsmith": {
       "name": "ChordSmith",
