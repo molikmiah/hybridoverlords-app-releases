@@ -1,14 +1,16 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T10:31:00Z",
+  "updated": "2026-12-29T11:05:31Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
       "version": "0.21.0",
-      "released": "2026-12-29T10:30:10Z",
+      "released": "2026-12-29T11:05:31Z",
       "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/samuraichop-v0.21.0",
       "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/samuraichop-v0.21.0/SamuraiChop-0.21.0.dmg",
       "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/samuraichop-v0.21.0/SamuraiChop-0.21.0.pkg",
+      "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/samuraichop-latest/SamuraiChop.dmg",
+      "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/samuraichop-latest/SamuraiChop.pkg",
       "notes": "Adds CHECK FOR UPDATES in the licence panel (version checker against the public release manifest); key/scale selectors, DAW STOP fix, INIT default patch from 0.19-0.20."
     },
     "dawreel": {
