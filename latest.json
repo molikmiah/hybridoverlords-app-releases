@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T11:06:15Z",
+  "updated": "2026-12-29T11:07:11Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -27,10 +27,12 @@
     "chordsmith": {
       "name": "ChordSmith",
       "version": "0.41.0",
-      "released": "2026-12-29T10:31:00Z",
+      "released": "2026-12-29T11:07:11Z",
       "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/chordsmith-v0.41.0",
       "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-v0.41.0/ChordSmith-0.41.0.dmg",
       "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-v0.41.0/ChordSmith-0.41.0.pkg",
+      "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-latest/ChordSmith.dmg",
+      "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/chordsmith-latest/ChordSmith.pkg",
       "notes": "Adds version checker: click the version in the header for CHECK FOR UPDATES / GET UPDATE (reads the public release manifest)."
     }
   }
