@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T13:41:57Z",
+  "updated": "2026-12-29T13:52:55Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.4.1",
-      "released": "2026-12-29T13:41:57Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.1",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.1/DAWReel-1.4.1.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.1/DAWReel-1.4.1.pkg",
+      "version": "1.4.2",
+      "released": "2026-12-29T13:52:55Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.2",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.2/DAWReel-1.4.2.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.2/DAWReel-1.4.2.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "Fixes: (1) blank preview pane on plugin load (the live preview image was hidden with the mock layer); (2) in-app camera permission prompt \u2014 a banner with ALLOW CAMERA (macOS prompt) and OPEN SETTINGS (deep-links to System Settings > Privacy & Security > Camera), auto-connects when access is granted, and explains when the host app doesn't declare camera access. Picking a webcam also turns the PiP on automatically."
+      "notes": "Webcam now works inside hosts that don't declare camera permission (e.g. Studio Pro 8): DAWReel ships a tiny 'DAWReel Camera' helper app (embedded in the plugin) that macOS lists under Privacy & Security > Camera. The in-app camera permission banner has ALLOW CAMERA / OPEN SETTINGS, reconnects automatically once granted, and explains the helper. Also fixes the blank preview pane on load (1.4.1)."
     },
     "chordsmith": {
       "name": "ChordSmith",
