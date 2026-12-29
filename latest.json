@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T13:52:55Z",
+  "updated": "2026-12-29T14:07:02Z",
   "apps": {
     "samuraichop": {
       "name": "Samurai Chop",
@@ -15,14 +15,14 @@
     },
     "dawreel": {
       "name": "DAWReel",
-      "version": "1.4.2",
-      "released": "2026-12-29T13:52:55Z",
-      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.2",
-      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.2/DAWReel-1.4.2.dmg",
-      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.2/DAWReel-1.4.2.pkg",
+      "version": "1.4.3",
+      "released": "2026-12-29T14:07:02Z",
+      "url": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/tag/dawreel-v1.4.3",
+      "dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.3/DAWReel-1.4.3.dmg",
+      "pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-v1.4.3/DAWReel-1.4.3.pkg",
       "latest_dmg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.dmg",
       "latest_pkg": "https://github.com/molikmiah/hybridoverlords-app-releases/releases/download/dawreel-latest/DAWReel.pkg",
-      "notes": "Webcam now works inside hosts that don't declare camera permission (e.g. Studio Pro 8): DAWReel ships a tiny 'DAWReel Camera' helper app (embedded in the plugin) that macOS lists under Privacy & Security > Camera. The in-app camera permission banner has ALLOW CAMERA / OPEN SETTINGS, reconnects automatically once granted, and explains the helper. Also fixes the blank preview pane on load (1.4.1)."
+      "notes": "Fixes the DAWReel Camera helper disconnecting right after it starts (macOS unix socket inherited non-blocking mode, so the plugin mis-read a large webcam frame as EOF and killed the helper \u2014 camera LED blinked and reconnected in a loop). Webcam now streams properly through DAWReel Camera in hosts like Studio Pro 8."
     },
     "chordsmith": {
       "name": "ChordSmith",
